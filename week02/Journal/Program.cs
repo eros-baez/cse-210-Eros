@@ -9,12 +9,12 @@ class Program
 
         while(userAnswer != "5")
         {
-            Console.Write("Hello, choose a option:");
-            Console.Write("1. Write");
-            Console.Write("2. Display");
-            Console.Write("3. Save");
-            Console.Write("4. Load");
-            Console.Write("5. Quite");
+            Console.WriteLine("Hello, choose a option:");
+            Console.WriteLine("1. Write");
+            Console.WriteLine("2. Display");
+            Console.WriteLine("3. Save");
+            Console.WriteLine("4. Load");
+            Console.WriteLine("5. Quite");
             Console.WriteLine("Your answer: ");
             userAnswer = Console.ReadLine();
             
